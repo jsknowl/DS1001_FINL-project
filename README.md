@@ -1,6 +1,6 @@
 # DS1001_FINL-project
 
-## Column Descriptions
+## Column DescriptionsHe 
 
 `age`: The age of the customer. It represents the customer's age at the time of data collection and can provide insights into age-based banking behaviors and preferences. 
 
